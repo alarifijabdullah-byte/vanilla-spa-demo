@@ -2,7 +2,7 @@
 @font-face{font-family:Disp;src:url(assets/fraunces-latin-300-500-normal.woff2) format('woff2');font-weight:300 500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:Ui;src:url(assets/manrope-latin-200-800.woff2) format('woff2');font-weight:200 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:ArD;src:url(assets/messiri-arabic-400-700-normal.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
-@font-face{font-family:Ar;src:url(assets/messiri-arabic-400-700-normal.woff2) format('woff2');font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
+@font-face{font-family:Ar;src:url(assets/notosans-arabic-400-500-normal.woff2) format('woff2');font-weight:400 500;font-style:normal;font-display:swap;unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1}
 :root{--ink:#3d3a2f;--paper:#f3ebdf;--deep:#2a2721;--acc:#a26f45;--pad:clamp(20px,5.2vw,96px);--head:76px;--line:color-mix(in srgb,currentColor 24%,transparent);--f:Ui,Ar,system-ui,sans-serif;--d:Disp,Ar,serif;--e:cubic-bezier(.2,.7,.2,1);--arh:500}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
@@ -333,3 +333,64 @@ html[lang=en] .nm .i,html[lang=en] .big .i{font-style:italic}
 .logo{letter-spacing:.04em;text-transform:none;font-size:18px}
 .sm.lt2{font-style:italic}
 @media (max-width:760px),(orientation:portrait) and (max-width:1000px){.logo{font-size:16px}}
+
+/* ===== round 3: reading type, services without pictures, booking in the brand's own light ===== */
+html[lang=ar] body{font-family:Ar,Ui,system-ui,sans-serif;font-weight:400;line-height:1.85}
+html[lang=ar] :is(nav a,#lang,.cta,.chip,.step,.lk,.hbk,.label,#chosen,.addr,footer,#demo,#rights,.sm.kd,.du,.ds,.lab){font-family:Ar,Ui,system-ui,sans-serif}
+html[lang=ar] :is(nav a,#lang,.cta,.chip,.step,.lk,.hbk,.label,#chosen){font-weight:500}
+html[lang=ar] :is(body,body *:not(.lt2):not(.lt2 *)){letter-spacing:0!important}
+html[lang=ar] .sm.kd{font-weight:500}
+.label{opacity:.86}
+#booking .label{opacity:.9}
+/* services: an editorial detail, a rule that draws, the text, the confirmed duration, a clear choice button */
+.more{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px clamp(24px,4vw,64px);padding:0 0 clamp(26px,3vw,44px);max-width:1100px;flex-wrap:nowrap}
+.more::before{content:"";grid-column:1/-1;height:1px;margin-bottom:clamp(6px,1vw,14px);background:color-mix(in srgb,currentColor 26%,transparent);transform:scaleX(0);transform-origin:var(--to,0 50%);transition:transform .9s var(--e) .08s}
+html[dir=rtl] .more::before{--to:100% 50%}
+.row.op .more::before,html.still .row[open] .more::before{transform:none}
+.more .ds{grid-column:1;margin:0;font-size:clamp(17px,1.35vw,21px);line-height:1.7;max-width:34em}
+html[lang=ar] .more .ds{font-size:clamp(17px,1.3vw,20px);line-height:1.9}
+.more .du{grid-column:1;margin:0;display:flex;align-items:baseline;gap:14px;font-size:clamp(16px,1.2vw,18px);line-height:1.6}
+.du .dk{font-size:14px;font-weight:500}
+#lang{letter-spacing:0!important}
+#demo,#rights{opacity:1!important}
+.du .dk::after{content:"";display:inline-block;width:18px;height:1px;background:currentColor;vertical-align:middle;margin-inline-start:12px;opacity:.6}
+.more .step{grid-column:2;grid-row:2/span 2;align-self:end;justify-self:end}
+.more:not(:has(p)) .step{grid-column:1;grid-row:2;justify-self:start}
+.step{gap:14px;min-height:48px;padding:0 22px;border:1px solid currentColor;border-radius:48px;white-space:nowrap;transition:background-color .45s var(--e),color .45s var(--e)}
+.step::after{display:none}
+.step .sx{width:16px;height:1px;background:currentColor;position:relative;transition:width .45s var(--e)}
+.step .sx::after{content:"";position:absolute;inset-inline-end:0;top:-3px;width:7px;height:7px;border-top:1px solid currentColor;border-inline-end:1px solid currentColor;transform:rotate(45deg)}
+html[dir=rtl] .step .sx::after{transform:rotate(-45deg)}
+.step:hover,.step:focus-visible{background:var(--ink);color:var(--paper)}
+.step:hover .sx,.step:focus-visible .sx{width:26px}
+.row summary:focus-visible{outline-offset:6px}
+/* header booking button, shown once the opening is passed */
+.hbk{display:none;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 18px;border-radius:44px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:14px;font-weight:500;line-height:1;white-space:nowrap;transition:background-color .35s,transform .25s var(--e)}
+header.solid .hbk{display:inline-flex;animation:hb .5s var(--e) both}
+@keyframes hb{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.hbk:hover{background:color-mix(in srgb,var(--ink) 80%,var(--acc))}
+.hbk:active{transform:scale(.96)}
+.hbk:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+html[lang=ar] .hbk{font-size:15px}
+/* gallery gone: services lead straight into booking */
+#services{padding-bottom:clamp(56px,7vw,110px)}
+/* booking: a field of the brand colour with one light and a material touch, no photograph */
+#booking::before{content:none}
+.bk-bg{position:absolute;inset:0;z-index:-2;opacity:1;overflow:hidden;
+  background:radial-gradient(70% 80% at var(--bx,82%) 8%,color-mix(in srgb,var(--acc) 34%,transparent),transparent 70%),
+             radial-gradient(60% 70% at var(--bx2,8%) 110%,color-mix(in srgb,var(--paper) 9%,transparent),transparent 70%),
+             linear-gradient(165deg,color-mix(in srgb,var(--deep) 86%,var(--acc)) 0%,var(--deep) 62%)}
+html[dir=rtl] .bk-bg{--bx:18%;--bx2:92%}
+.bk-bg::before,.bk-bg::after{content:"";position:absolute;inset:0;pointer-events:none}
+.bk-bg::after{opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html.still .bk-bg{opacity:1}
+#booking .cta{background:transparent}
+@media (max-width:760px),(orientation:portrait) and (max-width:1000px){
+  .more{grid-template-columns:1fr;gap:12px}
+  .more .step,.more:not(:has(p)) .step{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}
+  html[lang=ar] body{font-size:16.5px}
+  header.solid nav a[href="#booking"]{display:none}
+  .hbk{padding:0 14px}
+}
+@media (max-width:359px){header.solid nav a[href="#services"]{padding-inline:2px}.hbk{padding:0 12px;font-size:13px}html[lang=ar] .hbk{font-size:14px}}
+.bk-bg::before{background:conic-gradient(from 210deg at var(--bx,82%) 18%,transparent 0 25%,color-mix(in srgb,var(--paper) 9%,transparent) 32%,transparent 42% 100%);filter:blur(18px)}
