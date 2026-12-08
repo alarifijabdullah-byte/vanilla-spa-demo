@@ -7,10 +7,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#2a2721">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%233d3a2f'/%3E%3C/svg%3E">
-<script>if(location.protocol!=="file:"){var l=document.createElement("link");l.rel="preload";l.as="font";l.type="font/woff2";l.crossOrigin="";l.href="assets/cormorant-latin-300.woff2";document.head.appendChild(l)}</script>
+<script>if(location.protocol!=="file:"){var l=document.createElement("link");l.rel="preload";l.as="font";l.type="font/woff2";l.crossOrigin="";l.href="assets/messiri-arabic-400-700-normal.woff2";document.head.appendChild(l)}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="vanilla">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-up" viewBox="0 0 24 24"><path d="M7 17 17 7M9.5 7H17v7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-dn" viewBox="0 0 24 24"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
 <a class="skip" href="#services" data-t="skip"></a>
 <header>
   <a href="#home" class="logo">Vanilla Spa & More</a>
@@ -24,8 +25,8 @@
     </div>
     <canvas class="gl" aria-hidden="true"></canvas>
     <h1 class="mark duo" aria-label="Vanilla Spa & More"></h1>
-    <div class="meta"><div class="duo" id="place"></div><a class="cta dn" id="go" href="#booking"><span data-d="how"></span><i aria-hidden="true">↓</i></a></div>
-    <div class="end"><div class="duo" id="endt" aria-hidden="true"></div><a class="cta dn" id="show" href="#services"><span data-t="discover"></span><i aria-hidden="true">↓</i></a></div>
+    <div class="meta"><div class="duo" id="place"></div><a class="cta dn" id="go" href="#booking"><span data-d="how"></span><i aria-hidden="true"><svg class="ico dn"><use href="#i-dn"/></svg></i></a></div>
+    <div class="end"><div class="duo" id="endt" aria-hidden="true"></div><a class="cta dn" id="show" href="#services"><span data-t="discover"></span><i aria-hidden="true"><svg class="ico dn"><use href="#i-dn"/></svg></i></a></div>
   </div>
   <div class="still2"><picture id="pb"><source media="(orientation:portrait)" srcset="assets/macro-tall.webp"><img src="assets/macro.webp" width="1536" height="1024" alt="" decoding="async"></picture></div>
 </section>
@@ -36,24 +37,25 @@
 </section>
 <section id="gallery">
   <p class="label rise" data-t="gallery"></p>
-  <figure class="g gt"><div class="w"><img src="assets/portrait-tall.webp" data-k="portrait" alt="" loading="lazy" decoding="async" width="768" height="1152"></div></figure>
-  <figure class="g gw"><div class="w"><img src="assets/macro.webp" data-k="macro" alt="" loading="lazy" decoding="async" width="1536" height="1024"></div></figure>
+  <figure class="g gt"><div class="w"><img src="assets/portrait-tall.webp" data-k="portrait" alt="" loading="lazy" decoding="async" width="768" height="1152"></div><figcaption data-d="portrait"></figcaption></figure>
+  <figure class="g gw"><div class="w"><img src="assets/macro.webp" data-k="macro" alt="" loading="lazy" decoding="async" width="1536" height="1024"></div><figcaption data-d="macro"></figcaption></figure>
 </section>
 <section id="booking">
+  <div class="bk-bg" aria-hidden="true"><img src="assets/macro-soft.webp" alt="" loading="lazy" decoding="async"></div>
   <div class="hd"><p class="label" data-t="booking"></p><h2 data-d="branch"></h2></div>
   <div class="rise">
     <p class="label" data-t="pick" style="margin-bottom:16px"></p>
     <div id="chips"></div>
     <p id="chosen" hidden></p>
-    <a class="cta" id="reserve" target="_blank" rel="noopener noreferrer"><span data-d="cta"></span><i aria-hidden="true">↗</i></a>
+    <a class="cta" id="reserve" target="_blank" rel="noopener noreferrer"><span data-d="cta"></span><i aria-hidden="true"><svg class="ico up"><use href="#i-up"/></svg></i></a>
     <p id="leave" data-d="leave"></p>
   </div>
 </section>
 <section id="visit">
   <div class="hd"><p class="label" data-t="visit"></p><h2 data-d="location"></h2><p class="addr" data-d="branch"></p></div>
   <div class="links rise">
-    <a class="lk" id="map" target="_blank" rel="noopener noreferrer"><span data-t="maps"></span><i aria-hidden="true">↗</i></a>
-    <a class="lk" id="ig" target="_blank" rel="noopener noreferrer"><span data-t="ig"></span><i aria-hidden="true">↗</i></a>
+    <a class="lk" id="map" target="_blank" rel="noopener noreferrer"><span data-t="maps"></span><i aria-hidden="true"><svg class="ico up"><use href="#i-up"/></svg></i></a>
+    <a class="lk" id="ig" target="_blank" rel="noopener noreferrer"><span data-t="ig"></span><i aria-hidden="true"><svg class="ico up"><use href="#i-up"/></svg></i></a>
   </div>
 </section>
 </main>
@@ -80,8 +82,8 @@
     "Book on WhatsApp"
   ],
   "leave": [
-    "يفتح محادثة واتساب الحجز على الرقم 0556692446 المنشور في حساب فانيلا. لا تُرسل أي رسالة تلقائيًا. هاتف الحجز أيضًا 0114541100.",
-    "Opens a WhatsApp chat on 0556692446, the booking number on Vanilla's account. No message is sent automatically. Booking phone: 0114541100."
+    "تفتح محادثة واتساب الحجز مع فانيلا سبا، ولا تُرسل أي رسالة تلقائيًا. هاتف الحجز: 0114541100.",
+    "Opens a WhatsApp booking chat with Vanilla Spa. No message is sent automatically. Booking phone: 0114541100."
   ],
   "chosen": [
     "اخترتِ {s}. اختياركِ للتذكير فقط ولا يُرسل في المحادثة.",

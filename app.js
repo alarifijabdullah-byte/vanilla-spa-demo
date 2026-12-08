@@ -1,24 +1,23 @@
 (() => {
   'use strict';
-  const CFG = {"mark": ["Vanilla", "Spa & More"], "a": "portrait", "b": "macro", "f1": "#f3ebdf", "f2": "#2a2721", "win": "arch", "mirror": true, "org": [0.5, 0.5], "crop": {"a": {"x": 0, "w": 1}, "b": {"x": 0, "w": 1}}, "film": {"d": {"start": {"ax": 0.45, "ay": 0.5, "az": 1.5, "asx": 0.71, "asy": 0.54, "bx": 0.5, "by": 0.5, "bz": 1.12, "bsx": 0.5, "bsy": 0.5, "wx": 0.71, "wy": 0.54, "ww": 0.34, "wh": 0.74, "wr": 1, "dim": 0, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 24, {"wx": 0.5, "wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "az": 1.12, "asx": 0.5, "asy": 0.5}], [6, 16, {"fx": 1}, "none"], [24, 30, {"rev": 1}, "power1.inOut"], [56, 28, {"wx": 0.73, "wy": 0.54, "ww": 0.3, "wh": 0.74, "wr": 1, "bx": 0.47, "by": 0.42, "bz": 1.9, "bsx": 0.73, "bsy": 0.54}]], "text": {"mark": [2, 18], "meta": 4, "end": 81}, "markTo": {"scale": 1.18, "y": -16, "x": -2}}, "p": {"start": {"ax": 0.45, "ay": 0.55, "az": 1.3, "asx": 0.5, "asy": 0.36, "bx": 0.5, "by": 0.5, "bz": 1.0, "bsx": 0.5, "bsy": 0.5, "wx": 0.5, "wy": 0.36, "ww": 0.74, "wh": 0.44, "wr": 1, "dim": 0, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 24, {"wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "az": 1.0, "asy": 0.5}], [6, 16, {"fx": 1}, "none"], [24, 30, {"rev": 1}, "power1.inOut"], [56, 28, {"wy": 0.3, "ww": 0.62, "wh": 0.38, "wr": 1, "bx": 0.5, "by": 0.45, "bz": 1.6, "bsy": 0.3}]], "fitHero": true, "fitEnd": true, "text": {"mark": [2, 18], "meta": 4, "end": 81}, "markTo": {"scale": 1.1, "y": -30, "x": 0}}}, "enter": {"from": 104, "blur": 5, "dur": 1.7, "ease": "power3.out", "stag": 0.26, "sheen": 2.4, "sheenEase": "sine.inOut", "track": ".05em"}, "simg": ["portrait", "macro", "portrait"], "ui": {"services": ["الخدمات", "Services"], "gallery": ["المعرض", "Gallery"], "booking": ["الحجز", "Booking"], "visit": ["الموقع", "Location"], "book": ["احجزي", "Book"], "choose": ["الخدمات", "Services"], "discover": ["اختاري خدمتكِ", "Choose a service"], "step": ["اختاري هذه الخدمة", "Choose this service"], "pick": ["الخدمة", "Service"], "maps": ["الاتجاهات على خرائط Google", "Directions on Google Maps"], "ig": ["انستقرام", "Instagram"], "rights": ["© 2026 فيجل ستوديو. التصميم والكود ملك لفيجل، ولا يُنسخان أو يُستخدمان دون اتفاق مكتوب.", "© 2026 Vigil Studio. Design and code belong to Vigil and may not be copied or used without a written agreement."], "demo": ["تصوّر مستقل من فيجل وليس الموقع الرسمي. الصور مولّدة.", "Independent concept by Vigil, not the official site. Images are generated."], "top": ["إلى الأعلى", "Back to top"], "skip": ["تجاوز إلى الخدمات", "Skip to services"]}, "orgT": [0.5, 0.5]};
+  const CFG = {"mark": ["Vanilla", "Spa & More"], "a": "portrait", "b": "macro", "f1": "#f3ebdf", "f2": "#2a2721", "win": "arch", "mirror": true, "org": [0.5, 0.5], "crop": {"a": {"x": 0, "w": 1}, "b": {"x": 0, "w": 1}}, "film": {"d": {"start": {"ax": 0.45, "ay": 0.5, "az": 1.5, "asx": 0.71, "asy": 0.54, "bx": 0.5, "by": 0.5, "bz": 1.12, "bsx": 0.5, "bsy": 0.5, "wx": 0.71, "wy": 0.54, "ww": 0.34, "wh": 0.74, "wr": 1, "dim": 0, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 24, {"wx": 0.5, "wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "az": 1.12, "asx": 0.5, "asy": 0.5}], [6, 16, {"fx": 1}, "none"], [24, 30, {"rev": 1}, "power1.inOut"], [56, 28, {"wx": 0.73, "wy": 0.54, "ww": 0.3, "wh": 0.74, "wr": 1, "bx": 0.47, "by": 0.42, "bz": 1.9, "bsx": 0.73, "bsy": 0.54}]], "text": {"mark": [2, 18], "meta": 4, "end": 81}, "markTo": {"scale": 1.18, "y": -16, "x": -2}}, "p": {"start": {"ax": 0.45, "ay": 0.55, "az": 1.3, "asx": 0.5, "asy": 0.36, "bx": 0.5, "by": 0.5, "bz": 1.0, "bsx": 0.5, "bsy": 0.5, "wx": 0.5, "wy": 0.36, "ww": 0.74, "wh": 0.44, "wr": 1, "dim": 0, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 24, {"wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "az": 1.0, "asy": 0.5}], [6, 16, {"fx": 1}, "none"], [24, 30, {"rev": 1}, "power1.inOut"], [56, 28, {"wy": 0.3, "ww": 0.62, "wh": 0.38, "wr": 1, "bx": 0.5, "by": 0.45, "bz": 1.6, "bsy": 0.3}]], "fitHero": true, "fitEnd": true, "text": {"mark": [2, 18], "meta": 4, "end": 81}, "markTo": {"scale": 1.1, "y": -30, "x": 0}}}, "enter": {"from": 104, "blur": 5, "dur": 1.7, "ease": "power3.out", "stag": 0.26, "sheen": 2.4, "sheenEase": "sine.inOut", "track": ".05em"}, "simg": ["portrait", "macro", "portrait"], "ui": {"services": ["الخدمات", "Services"], "gallery": ["المعرض", "Gallery"], "booking": ["الحجز", "Booking"], "visit": ["الموقع", "Location"], "book": ["احجزي", "Book"], "choose": ["الخدمات", "Services"], "discover": ["اختاري خدمتكِ", "Choose a service"], "step": ["اختاري هذه الخدمة", "Choose this service"], "pick": ["الخدمة", "Service"], "maps": ["الاتجاهات على خرائط Google", "Directions on Google Maps"], "ig": ["انستقرام", "Instagram"], "rights": ["© 2026 فيجل ستوديو. التصميم والكود ملك لفيجل، ولا يُنسخان أو يُستخدمان دون اتفاق مكتوب.", "© 2026 Vigil Studio. Design and code belong to Vigil and may not be copied or used without a written agreement."], "demo": ["تصوّر مستقل من فيجل وليس الموقع الرسمي. الصور مولّدة.", "Independent concept by Vigil, not the official site. Images are generated."], "top": ["إلى الأعلى", "Back to top"], "skip": ["تجاوز إلى الخدمات", "Skip to services"]}, "orgT": [0.5, 0.5], "markAr": ["فانيلا سبا"], "open": {"z": 1.06, "d": 0.15, "dur": 2.4, "ease": "power2.inOut"}, "mo": {"e": "power3.out", "d": 1.3, "st": 0.12}, "gal": ["ellipse(0% 0% at 18% 82%)", "ellipse(150% 150% at 18% 82%)", "ellipse(0% 0% at 82% 82%)", 1.7, "power2.inOut"], "thw": ["ellipse(0% 0% at 20% 80%)", "ellipse(150% 150% at 20% 80%)"], "sth": [["portrait-tall", "50% 45%", 1.0], ["macro-tall", "45% 55%", 1.18], ["portrait-tall", "50% 45%", 1.6]]};
   const FX = `vec3 scene(vec2 p,float asp){
- vec2 dir=normalize(vec2(.94,.34)),q=vec2(p.x*asp,p.y);float s=dot(q,dir)/(asp*.94+.34),t=dot(q,vec2(-dir.y,dir.x));
- float live=step(.0001,rev)*(1.-smoothstep(.94,1.,rev));
- float f=mix(-.22,1.22,rev)+.034*sin(t*5.+rev*5.)+.017*sin(t*11.-1.);
- float x=s-f,fold=exp(-x*x/.014);
- vec2 off=dir*vec2(1./asp,1.)*fold*.045*sin(x*36.)*live;
- vec3 a=A(p+off);
- float sh=mix(-.25,1.25,fx);a+=vec3(1,0.95,0.86)*.2*sin(fx*3.1416)*exp(-pow((s-sh)/.08,2.));
- vec3 b=B(p-off*.7);
- float inn=smoothstep(.004,-.004,x);
- vec3 c=mix(a,b,inn);
- float w=.024*(1.+.4*sin(t*7.+2.)),h=clamp(x/w,0.,1.),band=smoothstep(-.003,0.,x)*(1.-smoothstep(w-.003,w,x));
- vec3 n=normalize(vec3(dir*cos(h*3.1416)*1.3,.4+sin(h*3.1416)));vec3 L=normalize(vec3(-.5,-.75,.55));
- float diff=max(dot(n,L),0.),spec=pow(max(dot(reflect(-L,n),vec3(0.,0.,1.)),0.),30.);
- vec3 lac=mix(vec3(0.62,0.5,0.36),vec3(0.97,0.9,0.78),diff)+spec*.8;
- c*=1.-.3*live*(1.-inn)*(1.-band)*smoothstep(w+.08,w,x);
- return mix(c,lac,band*live);
-}`;
+ float live=step(.0001,rev)*(1.-smoothstep(.93,1.,rev));
+ vec2 q=(p-org)*vec2(asp,1.);float d=length(q),th=atan(q.y,q.x);
+ float far=length(max(org,1.-org)*vec2(asp,1.))*1.1,sp=fract(th/6.2832+.5+rev*.35);
+ float r=rev*(far+.42)-.42*sp+.012*sin(th*3.+rev*6.),x=d-r;
+ float band=exp(-x*x/.0016)*live,tw=.55*exp(-x*x/.012)*live;
+ float cs=cos(tw),sn=sin(tw);vec2 rq=mat2(cs,-sn,sn,cs)*q;
+ vec3 a=A(org+rq/vec2(asp,1.));vec3 b=B(p+(rq-q)/vec2(asp,1.)*.35);
+ vec3 c=mix(a,b,smoothstep(.004,-.004,x));
+ float lit=pow(max(dot(q/(d+1e-4),normalize(vec2(-.6,-.8))),0.),3.);
+ c=mix(c,vec3(0.660,0.420,0.250),band*.28);c+=vec3(0.990,0.940,0.840)*band*(.18+.5*lit);
+ c+=vec3(0.990,0.940,0.840)*.14*sin(fx*3.1416)*exp(-pow((d-mix(.05,far,fx))/.06,2.));
+ return c;}
+vec3 opening(vec3 c,vec2 p,float asp){
+ vec2 q=(p-org)*vec2(asp,1.);float d=length(q),th=atan(q.y,q.x),far=length(max(org,1.-org)*vec2(asp,1.))*1.1;
+ float r=op*(far+.5)-.5*fract(th/6.2832+.5),x=d-r;
+ return mix(vec3(0.953,0.922,0.875),c,smoothstep(.01,-.01,x))+vec3(0.660,0.420,0.250)*exp(-x*x/.0015)*.3*(1.-op);}`;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const data = JSON.parse($('#content').textContent);
@@ -26,7 +25,7 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let en = /[?&]lang=en\b/.test(location.search), chosen = -1, tl = null, gl = null, U = {}, ready = false, W = 1, H = 1;
   const TX = { a: null, b: null };
-  const S = {}, I = { z: 1, f: 0, d: 0 };
+  const S = {}, I = { z: 1, f: 0, d: 0, op: 1 };
   const L = () => (en ? 1 : 0), t = k => CFG.ui[k][L()];
   const portrait = () => innerHeight > innerWidth;
 
@@ -51,16 +50,18 @@
     $$('[data-t]').forEach(e => { e.textContent = t(e.dataset.t); });
     $$('[data-d]').forEach(e => { const v = data[e.dataset.d]; e.textContent = Array.isArray(v) ? v[L()] : v; delete e.dataset.txt; });
     $('#lang').textContent = en ? 'عربي' : 'EN'; $('#lang').setAttribute('aria-label', en ? 'العربية' : 'English');
-    duo($('.mark'), CFG.mark.map(x => ['ln', x]), true);
-    duo($('#place'), [['sm kd', (en ? '' : data.arabic + ' · ') + data.kind[L()]], ['sm', data.location[L()]]]);
+    $$('.logo').forEach(e => { e.textContent = en ? data.name : data.arabic; });
+    $('.mark').setAttribute('aria-label', en ? data.name : data.arabic);
+    duo($('.mark'), (en ? CFG.mark : CFG.markAr).map(x => ['ln', x]), true);
+    duo($('#place'), [[en ? 'sm two ar2' : 'sm two lt2', en ? data.arabic : data.name], ['sm kd', data.kind[L()] + ' · ' + data.location[L()]]]);
     duo($('#endt'), [['lab', t('services')]].concat(data.services.map(s => ['big', s[L()]])));
     $('#pa img').alt = data[CFG.a][L()]; $('#pb img').alt = data[CFG.b][L()];
     // services list
     const list = $('#list'); list.textContent = '';
     data.services.forEach((s, i) => {
-      const d = el('details', 'row'); d.name = 'svc'; d.dataset.i = i;
+      const d = el('details', 'row'); d.dataset.i = i;
       const sum = el('summary'), nm = el('span', 'nm'), mk = el('span', 'm'); mk.append(el('span', 'i', s[L()])); nm.append(mk); sum.append(nm, el('span', 'ic'));
-      const more = el('div', 'more'), th = el('span', 'thw'), ti = new Image(); ti.alt = ''; ti.loading = 'lazy'; ti.width = 768; ti.height = 1152; ti.src = 'assets/' + CFG.simg[i] + '-tall.webp'; th.append(ti); more.append(th, el('p', '', s[2 + L()]));
+      const more = el('div', 'more'), th = el('span', 'thw'), ti = new Image(); ti.alt = ''; ti.loading = 'lazy'; ti.width = 768; ti.height = 1152; const sth = CFG.sth[i]; ti.src = 'assets/' + sth[0] + '.webp'; ti.style.objectPosition = sth[1]; ti.style.setProperty('--z', sth[2]); th.append(ti); more.append(th, el('p', '', s[2 + L()]));
       const a = el('a', 'step', t('step')); a.href = '#booking'; a.addEventListener('click', () => choose(i)); more.append(a);
       d.append(sum, more); list.append(d);
     });
@@ -83,14 +84,21 @@
 in vec2 q;void main(){gl_Position=vec4(q,0.,1.);}`;
   const FS = `#version 300 es
 precision highp float;
-uniform sampler2D tA,tAs,tB,tBs;uniform vec2 R,org;uniform vec4 ca,cb,box,rr;uniform float fa,fb,rev,fx,dim,fm,dk;uniform vec3 f1,f2;out vec4 o;
+uniform sampler2D tA,tAs,tB,tBs;uniform vec2 R,org;uniform vec4 ca,cb,box,rr;uniform float fa,fb,rev,fx,dim,fm,dk,op;uniform vec3 f1,f2;out vec4 o;
 vec3 smp(sampler2D t,sampler2D s,vec4 c,float f,vec2 p){vec2 u=clamp(c.xy+p*c.zw,0.,1.);vec3 a=texture(t,u).rgb,b=texture(s,u).rgb;a+=(a-b)*.2*(1.-f);return mix(a,b,f);}
 vec3 A(vec2 p){return smp(tA,tAs,ca,fa,p);}vec3 B(vec2 p){return smp(tB,tBs,cb,fb,p);}
 float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1.,0.)),f.x),mix(h21(i+vec2(0.,1.)),h21(i+1.),f.x),f.y);}
 float sdRB(vec2 p,vec2 b,vec4 r){r.xy=(p.x>0.)?r.xy:r.zw;r.x=(p.y>0.)?r.x:r.y;vec2 q=abs(p)-b+r.x;return min(max(q.x,q.y),0.)+length(max(q,0.))-r.x;}
 ${FX}
-void main(){vec2 fc=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y),p=fc/R;vec3 c=scene(p,R.x/R.y);
-c*=1.-dim*(.3+.55*smoothstep(.25,1.,p.y));c*=1.-.5*smoothstep(.15,0.,p.y);c+=(h21(fc)-.5)*.02;
+void main(){vec2 fc=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y),p=fc/R;vec3 c=scene(p,R.x/R.y);if(op<1.)c=opening(c,p,R.x/R.y);
+
+#ifdef LIGHTDIM
+c=mix(c,vec3(.965),dim*(.1+.32*smoothstep(.25,1.,p.y)));c=mix(c,vec3(.965),.3*smoothstep(.15,0.,p.y));
+#else
+c*=1.-dim*(.3+.55*smoothstep(.25,1.,p.y));c*=1.-.5*smoothstep(.15,0.,p.y);
+#endif
+c+=(h21(fc)-.5)*.02;
 c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=vec4(c,1.);}`;
   const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
   function initGL() {
@@ -101,7 +109,7 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     g.useProgram(pr);
     const buf = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, buf); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW);
     const loc = g.getAttribLocation(pr, 'q'); g.enableVertexAttribArray(loc); g.vertexAttribPointer(loc, 2, g.FLOAT, false, 0, 0);
-    for (const n of ['tA', 'tAs', 'tB', 'tBs', 'R', 'org', 'ca', 'cb', 'box', 'rr', 'fa', 'fb', 'rev', 'fx', 'dim', 'fm', 'dk', 'f1', 'f2']) U[n] = g.getUniformLocation(pr, n);
+    for (const n of ['tA', 'tAs', 'tB', 'tBs', 'R', 'org', 'ca', 'cb', 'box', 'rr', 'fa', 'fb', 'rev', 'fx', 'dim', 'fm', 'dk', 'op', 'f1', 'f2']) U[n] = g.getUniformLocation(pr, n);
     ['tA', 'tAs', 'tB', 'tBs'].forEach((n, i) => g.uniform1i(U[n], i));
     g.uniform3fv(U.f1, hex(CFG.f1)); g.uniform3fv(U.f2, hex(CFG.f2));
     cv.addEventListener('webglcontextlost', e => { e.preventDefault(); ready = false; toStill(); });
@@ -150,7 +158,7 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     gl.uniform2f(U.R, W, H); gl.uniform2f(U.org, ox, oy); gl.uniform4fv(U.ca, ca); gl.uniform4fv(U.cb, cb);
     gl.uniform4f(U.box, cx, cy, hw, hh); gl.uniform4fv(U.rr, rr);
     gl.uniform1f(U.fa, Math.min(1, S.af + I.f)); gl.uniform1f(U.fb, S.bf); gl.uniform1f(U.rev, S.rev); gl.uniform1f(U.fx, S.fx);
-    gl.uniform1f(U.dim, S.dim); gl.uniform1f(U.fm, S.fm); gl.uniform1f(U.dk, I.d);
+    gl.uniform1f(U.dim, S.dim); gl.uniform1f(U.fm, S.fm); gl.uniform1f(U.dk, I.d); gl.uniform1f(U.op, I.op);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     clips();
   }
@@ -182,7 +190,7 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
   function build() {
     if (tl) { tl.scrollTrigger && tl.scrollTrigger.kill(); tl.kill(); }
     ScrollTrigger.getAll().forEach(s => s.kill());
-    gsap.set($$('.mark,.mark .m,.duo,.meta,.end,.i,.wd,.g .w,.g img,.row,.rise,.ic,.hd .label,.addr,header .logo', document), { clearProps: 'all' });
+    gsap.set($$('.mark,.mark .m,.duo,.meta,.end,.i,.wd,.g .w,.g img,.g figcaption,.row,.rise,.ic,.hd .label,.addr,header .logo,.bk-bg,.bk-bg img,.chip,#reserve,#reserve > *,#leave,.lk', document), { clearProps: 'all' });
     const c = CFG.film[portrait() ? 'p' : 'd'];
     Object.assign(S, c.start);
     // where type sits under the picture, the picture window is measured from the type so the two never touch
@@ -234,20 +242,35 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     gsap.set('.end .cta', { autoAlpha: 0, y: 18 }); tl.to('.end .cta', { autoAlpha: 1, y: 0, duration: 5, ease: 'power2.out' }, T.end + 5);
     tl.set({}, {}, 100);
     // page sections
+    const M = CFG.mo;
     const st = { trigger: '#list', start: 'top 84%' }, rin = () => $$('.row').forEach((r, i) => setTimeout(() => r.classList.add('in'), i * 110));
     ScrollTrigger.create({ ...st, onEnter: rin, onRefresh: x => { if (x.progress > 0) rin(); } });
-    gsap.from($$('.nm .i'), { yPercent: 112, duration: 1.15, ease: 'power4.out', stagger: .11, scrollTrigger: st });
+    gsap.from($$('.nm .i'), { yPercent: 112, duration: M.d, ease: M.e, stagger: M.st, scrollTrigger: st }); ScrollTrigger.create({ ...st, onEnter: () => $('#services').classList.add('on') });
     gsap.from($$('.row .ic'), { opacity: 0, scale: .6, duration: .8, ease: 'power2.out', stagger: .11, delay: .3, scrollTrigger: st });
     $$('.hd').forEach(h => {
       const ht = { trigger: h, start: 'top 86%' };
       gsap.from($$('.label,.addr', h), { opacity: 0, y: 14, duration: .9, ease: 'power2.out', scrollTrigger: ht });
-      gsap.from(lines($('h2', h)), { yPercent: 112, duration: 1.2, ease: 'power4.out', stagger: .13, scrollTrigger: ht });
+      gsap.from(lines($('h2', h)), { yPercent: 112, duration: M.d, ease: M.e, stagger: M.st, scrollTrigger: ht }); ScrollTrigger.create({ ...ht, onEnter: () => h.classList.add('on') });
     });
-    $$('.rise').forEach(e => gsap.from(e, { opacity: 0, y: 40, filter: 'blur(8px)', duration: 1.2, ease: 'power3.out', scrollTrigger: { trigger: e, start: 'top 86%' } }));
-    $$('.g').forEach(g => {
-      const w = $('.w', g), im = $('img', g);
-      gsap.fromTo(w, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.5, ease: 'power4.out', scrollTrigger: { trigger: g, start: 'top 88%' } });
-      gsap.fromTo(im, { yPercent: -7, scale: 1.16 }, { yPercent: 7, scale: 1.16, ease: 'none', scrollTrigger: { trigger: g, start: 'top bottom', end: 'bottom top', scrub: true } });
+    $$('.rise').filter(e => !e.closest('#booking,#visit')).forEach(e => gsap.from(e, { opacity: 0, y: 30, duration: 1.1, ease: M.e, scrollTrigger: { trigger: e, start: 'top 88%' } }));
+    // the booking panel closes the page: backdrop, title lines, the choice of service, then the button draws itself
+    const bk = { trigger: '#booking', start: 'top 72%' }, tb = gsap.timeline({ scrollTrigger: bk, defaults: { ease: M.e } });
+    tb.fromTo('.bk-bg', { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.6, ease: 'sine.out' }, 0)
+      .fromTo('.bk-bg img', { scale: 1.25 }, { scale: 1.08, duration: 2.4, ease: 'power2.out', clearProps: 'transform' }, 0)
+      .from($$('#booking .rise > .label, #chips .chip'), { y: 18, autoAlpha: 0, duration: .7, stagger: .07 }, .55)
+      .fromTo('#reserve', { clipPath: 'inset(0% 50% 0% 50% round 60px)' }, { clipPath: 'inset(0% 0% 0% 0% round 60px)', duration: .9, ease: 'expo.inOut', clearProps: 'clipPath' }, '>-.1')
+      .from($$('#reserve > *'), { y: 14, autoAlpha: 0, duration: .6, stagger: .08 }, '>-.45')
+      .from('#leave', { autoAlpha: 0, duration: .8 }, '>-.2');
+    gsap.from($$('#visit .lk'), { y: 20, autoAlpha: 0, duration: .8, ease: M.e, stagger: .1, scrollTrigger: { trigger: '#visit', start: 'top 80%' } });
+
+    $$('.g').forEach((g, n) => {
+      const w = $('.w', g), im = $('img', g), cap = $('figcaption', g), G = CFG.gal, rt = document.dir === 'rtl';
+      const from = rt && G[2] ? G[2] : G[0];
+      const tg = gsap.timeline({ scrollTrigger: { trigger: g, start: 'top 86%' }, delay: n * .18 });
+      tg.fromTo(w, { clipPath: from }, { clipPath: G[1], duration: G[3], ease: G[4], clearProps: 'clipPath' })
+        .fromTo(im, { scale: 1.32 }, { scale: 1.12, duration: G[3] + .5, ease: 'power3.out' }, 0);
+      if (cap) tg.from(cap, { y: 12, autoAlpha: 0, duration: .8, ease: 'power3.out' }, G[3] * .6);
+      gsap.fromTo(w, { yPercent: n ? 4 : -2 }, { yPercent: n ? -4 : 2, ease: 'none', scrollTrigger: { trigger: g, start: 'top bottom', end: 'bottom top', scrub: true } });
     });
     ScrollTrigger.refresh(); draw();
   }
@@ -261,8 +284,9 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
   }
   function intro() {
     if (scrollY > 8) return;
-    I.z = 1.1; I.f = 1; I.d = .4;
-    gsap.to(I, { z: 1, f: 0, d: 0, duration: 2, ease: 'power2.out', onUpdate: draw });
+    const O = CFG.open; I.z = O.z; I.f = 1; I.d = O.d; I.op = 0;
+    gsap.to(I, { z: 1, f: 0, d: 0, duration: O.dur + .6, ease: 'power2.out', onUpdate: draw });
+    gsap.to(I, { op: 1, duration: O.dur, ease: O.ease, onUpdate: draw });
   }
   // the name comes in once, word by word through its mask, and each brand adds one light effect of its own inside the letters
   function enter() {
@@ -275,10 +299,13 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
       if (E.outline) gsap.fromTo(w, { '--fa': 0, '--sw': E.outline + 'px' }, { '--fa': 1, '--sw': '0px', duration: .6, ease: 'power2.inOut', stagger: E.stag, delay: E.dur * .5 });
       gsap.fromTo(w, { backgroundPositionX: '100%' }, { backgroundPositionX: '0%', duration: E.sheen, ease: E.sheenEase, stagger: E.stag * .8, delay: E.dur * .7 + (E.outline ? .35 : 0) });
     }
-    if (E.track) gsap.from(mk.children, { letterSpacing: E.track, duration: E.dur * 1.25, ease: 'power2.out', clearProps: 'letterSpacing' });
+    if (E.track && en) gsap.from(mk.children, { letterSpacing: E.track, duration: E.dur * 1.25, ease: 'power2.out', clearProps: 'letterSpacing' });
     const dm = $('#rip feDisplacementMap');
     if (E.ripple && dm) { mk.style.filter = 'url(#rip)'; gsap.fromTo(dm, { attr: { scale: E.ripple } }, { attr: { scale: 0 }, duration: E.dur * 1.4, ease: 'sine.out', onComplete: () => { mk.style.filter = ''; } }); }
-    gsap.from('.meta > *', { autoAlpha: 0, y: 14, duration: .55, ease: 'power3.out', stagger: .06 });
+    const mi = $$('.meta .k .i'), mp = $$('.meta .p .i');
+    gsap.fromTo([mi, mp], { yPercent: 105 }, { yPercent: 0, duration: 1.1, ease: 'power4.out', stagger: .12, delay: E.dur * .55 });
+    const go = $('#go'); gsap.fromTo(go, { clipPath: 'inset(0% 50% 0% 50% round 60px)', autoAlpha: 0 }, { clipPath: 'inset(0% 0% 0% 0% round 60px)', autoAlpha: 1, duration: 1, ease: 'expo.inOut', delay: E.dur * .55 + .45, clearProps: 'clipPath' });
+    gsap.fromTo($$('#go > *'), { y: 16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .7, ease: 'power3.out', stagger: .08, delay: E.dur * .55 + .9, clearProps: 'transform' });
     gsap.from('header', { autoAlpha: 0, y: -14, duration: .55, ease: 'power3.out' });
   }
   // pointer devices: the picture that belongs to the service follows the cursor over the list
@@ -288,7 +315,7 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     list.addEventListener('pointermove', e => {
       const r = e.target.closest('.row'), show = !!r && !r.open && !still;
       if (show) {
-        const f = 'assets/' + CFG.simg[r.dataset.i] + '-tall.webp'; if (!im.src.endsWith(f)) im.src = f;
+        const f = 'assets/' + CFG.sth[r.dataset.i][0] + '.webp'; im.style.objectPosition = CFG.sth[r.dataset.i][1]; if (!im.src.endsWith(f)) im.src = f;
         const q = r.getBoundingClientRect(), pw = pk.offsetWidth, ph = pk.offsetHeight, below = q.bottom + ph + 16 < innerHeight && r.nextElementSibling;
         const x = Math.max(12, Math.min(innerWidth - pw - 12, e.clientX + (document.dir === 'rtl' ? -pw - 28 : 28))), y = below ? q.bottom + 10 : q.top - ph - 10;
         if (!pk.classList.contains('on')) gsap.set(pk, { x, y }); mx(x); my(y);
@@ -307,13 +334,31 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     addEventListener('scroll', run, { passive: true }); addEventListener('resize', run); run();
   }
 
+  // services open and close with a measured height, the picture uncovered in the brand's own shape, then the text
+  function acc() {
+    const SH = CFG.thw;
+    const shut = d => { const m = $('.more', d); gsap.killTweensOf(m); gsap.to(m, { height: 0, duration: .55, ease: 'power3.inOut', onComplete: () => { d.open = false; gsap.set(m, { clearProps: 'height' }); } }); d.classList.remove('op'); };
+    $$('.row').forEach(d => {
+      $('summary', d).addEventListener('click', e => {
+        if (still) return; e.preventDefault();
+        if (d.open && d.classList.contains('op')) return shut(d);
+        $$('.row').forEach(o => { if (o !== d && o.open) shut(o); });
+        d.open = true; d.classList.add('op'); const m = $('.more', d); gsap.killTweensOf(m);
+        gsap.fromTo(m, { height: 0 }, { height: 'auto', duration: .8, ease: 'power3.inOut', onComplete: () => gsap.set(m, { clearProps: 'height' }) });
+        gsap.fromTo($('.thw', d), { clipPath: SH[0] }, { clipPath: SH[1], duration: 1.05, ease: 'expo.out', delay: .12, clearProps: 'clipPath' });
+        const ti = $('.thw img', d), z = +ti.style.getPropertyValue('--z') || 1; gsap.fromTo(ti, { scale: z * 1.22 }, { scale: z, duration: 1.4, ease: 'power3.out', delay: .12, clearProps: 'transform' });
+        gsap.fromTo($$('.more > p,.more > .step', d), { y: 22, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .8, ease: 'power3.out', stagger: .09, delay: .28, clearProps: 'all' });
+      });
+    });
+  }
+
   /* ---------- start ---------- */
   function toStill() {
     if (still) return; still = true;
     if (window.gsap && window.ScrollTrigger) {
       if (tl) { tl.scrollTrigger && tl.scrollTrigger.kill(); tl.kill(); }
       ScrollTrigger.getAll().forEach(s => s.kill());
-      const all = $$('.mark,.mark .m,.duo,.meta,.meta > *,.end,.end .cta,.i,.wd,.g .w,.g img,.row,.rise,.ic,.hd .label,.addr,header,header .logo,main,footer');
+      const all = $$('.mark,.mark .m,.duo,.meta,.meta > *,.end,.end .cta,.i,.wd,.g .w,.g img,.g figcaption,.row,.rise,.ic,.hd .label,.addr,header,header .logo,main,footer,#go,#go > *,.bk-bg,.bk-bg img,.chip,#reserve,#reserve > *,#leave,#chosen,.lk,.more,.more > *,.thw');
       gsap.killTweensOf(all); gsap.killTweensOf(S); gsap.killTweensOf(I); gsap.set(all, { clearProps: 'all' });
     }
     for (const d of $$('.duo', stage)) { d.lastElementChild.style.clipPath = ''; d.firstElementChild.style.visibility = ''; }
@@ -334,9 +379,10 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     let rw = innerWidth, rh = innerHeight, rt;
     addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (still) return; if (innerWidth === rw && Math.abs(innerHeight - rh) < 120) { rh = innerHeight; return; } rw = innerWidth; rh = innerHeight; size(); build(); textures(); }, 120); });
     addEventListener('pageshow', () => { if (!still) { size(); draw(); } });
-    peek();
+    peek(); acc();
   }
   spy();
+  if ('IntersectionObserver' in window) { const bg = $('.bk-bg'); if (bg) new IntersectionObserver(es => es.forEach(x => bg.classList.toggle('vis', x.isIntersecting))).observe($('#booking')); }
   $('#lang').addEventListener('click', () => {
     const sw = () => { en = !en; fill(); if (!still) { build(); } };
     if (still) return sw();
